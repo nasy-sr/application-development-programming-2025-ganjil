@@ -17,6 +17,15 @@
 
 ---
 
+## APK Screenshots
+
+<p align="center">
+  <img src="screenshots/newsapp1.jpg" width="260" alt="News App APK Screenshot 1" />
+  <img src="screenshots/newsapp2.jpg" width="260" alt="News App APK Screenshot 2" />
+</p>
+
+---
+
 ## How to Run Locally
 
 1. Clone this repository and navigate to the project directory:
@@ -29,3 +38,9 @@
    flutter pub get
    flutter run
    ```
+
+---
+
+## Download APK
+
+* **Android APK (v1.0.0-newsapp):** [Download from GitHub Releases](https://github.com/nasy-sr/application-development-programming-2025-ganjil/releases/tag/v1.0.0-newsapp)
