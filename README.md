@@ -24,6 +24,7 @@ Archive of assignments, lab exercises, projects, and documentation for the **App
 | Folder | Topic / Project | Description |
 | :--- | :--- | :--- |
 | `modul-04-state-management/` | Module 4: State Management | Assignment covering Flutter state management approaches: `setState`, `Provider`, and `Redux`. |
+| `modul-05-news-app/` | Module 5: News App | Flutter news application consuming an API with `Provider` state management. |
 | `sesi-05-06-aplikasi-wisata/` | Wisata Jawa Timur App (`wisatasampit_2354`) | Flutter application featuring tourism destinations in East Java (combined Part 01 & Part 02), deployed to GitHub Pages. |
 
 ---
