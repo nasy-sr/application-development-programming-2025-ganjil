@@ -1,4 +1,4 @@
-name: Deploy Wisata Jawa Timur & Modul 4 Web
+name: Deploy Wisata Jawa Timur, Modul 4 & Modul 5 Web
 
 on:
   push:
@@ -50,6 +50,15 @@ jobs:
           flutter pub get
           flutter build web --release --base-href "/application-development-programming-2025-ganjil/modul-04/redux/"
           cp -r build/web ../../sesi-05-06-aplikasi-wisata/wisatasampit_2354/build/web/modul-04/redux
+
+      - name: Build Modul 5 (News App)
+        run: |
+          mkdir -p sesi-05-06-aplikasi-wisata/wisatasampit_2354/build/web/modul-05
+
+          cd modul-05-news-app/newsapp_2354
+          flutter pub get
+          flutter build web --release --base-href "/application-development-programming-2025-ganjil/modul-05/newsapp/"
+          cp -r build/web ../../sesi-05-06-aplikasi-wisata/wisatasampit_2354/build/web/modul-05/newsapp
 
       - name: Upload GitHub Pages artifact
         uses: actions/upload-pages-artifact@v3
