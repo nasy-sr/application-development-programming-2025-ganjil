@@ -35,6 +35,7 @@ Archive of assignments, lab exercises, projects, and documentation for the **App
 application-development-programming-2025-ganjil/
 ├── .github/workflows/          # GitHub Actions workflow for automated GitHub Pages deployment
 ├── modul-04-state-management/  # Module 4 assignment (setState, Provider, Redux)
+├── modul-05-news-app/          # Module 5 assignment (News App with API & Provider)
 ├── sesi-05-06-aplikasi-wisata/ # Sessions 5–6 Flutter project (wisatasampit_2354)
 └── README.md                   # Repository documentation
 ```
