@@ -13,6 +13,9 @@ Archive of assignments, lab exercises, projects, and documentation for the **App
 ## Live Demo
 
 * **Wisata Jawa Timur (Flutter Web):** [https://nasy-sr.github.io/application-development-programming-2025-ganjil/](https://nasy-sr.github.io/application-development-programming-2025-ganjil/)
+* **`setState` (`setstate2354`):** [https://nasy-sr.github.io/application-development-programming-2025-ganjil/modul-04/setstate/](https://nasy-sr.github.io/application-development-programming-2025-ganjil/modul-04/setstate/)
+* **`Provider` (`provider_2354`):** [https://nasy-sr.github.io/application-development-programming-2025-ganjil/modul-04/provider/](https://nasy-sr.github.io/application-development-programming-2025-ganjil/modul-04/provider/)
+* **`Redux` (`redux2354`):** [https://nasy-sr.github.io/application-development-programming-2025-ganjil/modul-04/redux/](https://nasy-sr.github.io/application-development-programming-2025-ganjil/modul-04/redux/)
 
 ---
 
