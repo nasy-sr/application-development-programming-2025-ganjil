@@ -1,4 +1,4 @@
-﻿# Pertemuan 1 - Latihan: Aplikasi Wisata Part 01
+﻿# Sesi 5 - Latihan: Aplikasi Wisata Part 01
 
 Mata kuliah: Application Development / Programming (Kelas 3A, Periode 2025/2026 Ganjil)
 Dosen pengajar: Elika Thea Kirana, S.T., M.Kom.
