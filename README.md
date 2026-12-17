@@ -20,7 +20,7 @@ Archive of assignments, lab exercises, projects, and documentation for the **App
 
 | Folder | Topic / Project | Description |
 | :--- | :--- | :--- |
-| `sesi-05-06-aplikasi-wisata/` | Wisata Jawa Timur App (`wisatajawatimur_2354`) | Flutter application featuring tourism destinations in Sampit (combined Part 01 & Part 02), deployed to GitHub Pages. |
+| `sesi-05-06-aplikasi-wisata/` | Wisata Jawa Timur App (`wisatajawatimur_2354`) | Flutter application featuring tourism destinations in East Java (combined Part 01 & Part 02), deployed to GitHub Pages. |
 
 ---
 
