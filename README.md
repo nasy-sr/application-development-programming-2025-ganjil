@@ -1,2 +1,65 @@
-# application-development-programming-2025-ganjil
-Archive of assignments, lab exercises, and projects for Application Development/Programming (Class 3A, 2025/2026 Odd Semester).
+# Application Development/Programming (2025/2026 Odd Semester)
+
+Archive of assignments, lab exercises, projects, and documentation for the **Application Development/Programming** course.
+
+* **Class:** 3A
+* **Academic Period:** 2025/2026 Odd Semester (Ganjil)
+* **Lecturer:** Elika Thea Kirana, S.T., M.Kom.
+* **Language / Framework:** Dart, Flutter
+* **Author:** Nasywa Salsabiila Romadhona
+
+---
+
+## Live Demo
+
+* **Wisata Sampit (Flutter Web):** [https://nasy-sr.github.io/application-development-programming-2025-ganjil/](https://nasy-sr.github.io/application-development-programming-2025-ganjil/)
+
+---
+
+## Course Sessions & Projects
+
+| Folder | Topic / Project | Description |
+| :--- | :--- | :--- |
+| `sesi-05-06-aplikasi-wisata/` | Wisata Sampit App (`wisatasampit_2354`) | Flutter application featuring tourism destinations in Sampit (combined Part 01 & Part 02), deployed to GitHub Pages. |
+
+---
+
+## Repository Structure
+
+```text
+application-development-programming-2025-ganjil/
+├── .github/workflows/          # GitHub Actions workflow for automated GitHub Pages deployment
+├── sesi-05-06-aplikasi-wisata/ # Sessions 5–6 Flutter project (wisatasampit_2354)
+└── README.md                   # Repository documentation
+```
+
+---
+
+## Tech Stack & Deployment
+
+* **Framework:** Flutter (Dart)
+* **Target Platforms:** Android, iOS, Web, Windows, Linux, macOS
+* **CI/CD & Hosting:** GitHub Actions & GitHub Pages (`deploy-wisata-web.yml`)
+
+---
+
+## How to Run Locally
+
+1. Clone this repository to your local machine:
+   ```bash
+   git clone [https://github.com/nasy-sr/application-development-programming-2025-ganjil.git](https://github.com/nasy-sr/application-development-programming-2025-ganjil.git)
+   ```
+2. Navigate to the Flutter project directory:
+   ```bash
+   cd application-development-programming-2025-ganjil/sesi-05-06-aplikasi-wisata/wisatasampit_2354
+   ```
+3. Install dependencies:
+   ```bash
+   flutter pub get
+   ```
+4. Run the application on an emulator, physical device, or Chrome:
+   ```bash
+   flutter run
+   # or for web:
+   flutter run -d chrome
+   ```
