@@ -20,7 +20,8 @@ Archive of assignments, lab exercises, projects, and documentation for the **App
 
 | Folder | Topic / Project | Description |
 | :--- | :--- | :--- |
-| `sesi-05-06-aplikasi-wisata/` | Wisata Jawa Timur App (`wisatajawatimur_2354`) | Flutter application featuring tourism destinations in East Java (combined Part 01 & Part 02), deployed to GitHub Pages. |
+| `modul-04-state-management/` | Module 4: State Management | Assignment covering Flutter state management approaches: `setState`, `Provider`, and `Redux`. |
+| `sesi-05-06-aplikasi-wisata/` | Wisata Jawa Timur App (`wisatasampit_2354`) | Flutter application featuring tourism destinations in East Java (combined Part 01 & Part 02), deployed to GitHub Pages. |
 
 ---
 
@@ -29,6 +30,7 @@ Archive of assignments, lab exercises, projects, and documentation for the **App
 ```text
 application-development-programming-2025-ganjil/
 ├── .github/workflows/          # GitHub Actions workflow for automated GitHub Pages deployment
+├── modul-04-state-management/  # Module 4 assignment (setState, Provider, Redux)
 ├── sesi-05-06-aplikasi-wisata/ # Sessions 5–6 Flutter project (wisatasampit_2354)
 └── README.md                   # Repository documentation
 ```
@@ -49,7 +51,7 @@ application-development-programming-2025-ganjil/
    ```bash
    git clone [https://github.com/nasy-sr/application-development-programming-2025-ganjil.git](https://github.com/nasy-sr/application-development-programming-2025-ganjil.git)
    ```
-2. Navigate to the Flutter project directory:
+2. Navigate to the Flutter project directory (e.g., `sesi-05-06-aplikasi-wisata/wisatasampit_2354`):
    ```bash
    cd application-development-programming-2025-ganjil/sesi-05-06-aplikasi-wisata/wisatasampit_2354
    ```
