@@ -1,22 +1,26 @@
-﻿# Modul 6 & 7 - News App: Notifikasi Terjadwal & Bookmark
+# Modules 6 & 7 - News App: Scheduled Notifications & Bookmark
 
-Mata kuliah: Application Development / Programming (Kelas 3A, Periode 2025/2026 Ganjil)
-Dosen pengajar: Elika Thea Kirana, S.T., M.Kom.
+* **Course:** Application Development / Programming (Class 3A, 2025/2026 Odd Semester / *Ganjil*)
+* **Lecturer:** Elika Thea Kirana, S.T., M.Kom.
+* **Assignment:**
+  * **Module 6:** Add scheduled notifications to the News App (`AndroidAlarmManager`, `BackgroundService`, `NotificationHelper`, `SchedulingProvider`, `DateTimeHelper`).
+  * **Module 7:** Add news bookmarking with SQLite (`DatabaseHelper`, `DatabaseProvider`) and a Dark Theme setting using `SharedPreferences` (`PreferencesHelper`, `PreferencesProvider`).
 
-Tugas:
-- **Modul 6:** menambahkan notifikasi terjadwal pada News App (`AndroidAlarmManager`, `BackgroundService`, `NotificationHelper`, `SchedulingProvider`, `DateTimeHelper`).
-- **Modul 7:** menambahkan fitur Bookmark berita dengan SQLite (`DatabaseHelper`, `DatabaseProvider`) dan pengaturan Dark Theme menggunakan `SharedPreferences` (`PreferencesHelper`, `PreferencesProvider`).
+---
 
-## Isi
+## Repository Contents
 
-| Folder / File | Keterangan |
-|---|---|
-| `news_app_bookmark/` | Proyek Flutter lengkap (API News, Provider, Alarm Manager, Local Notification, SQLite Bookmark, SharedPreferences) |
-| `laporan/LAP07_2354.pdf` | Laporan alur kerja, hubungan antar kelas, & hasil testing |
+| Folder / File | Description |
+| :--- | :--- |
+| `news_app_bookmark/` | Complete Flutter project (News API, `Provider`, Alarm Manager, Local Notifications, SQLite Bookmark, `SharedPreferences`) |
+| `laporan/LAP07_2354.pdf` | Workflow, class relationships, and testing report |
 
-*(Catatan keamanan: API Key pada `news_app_bookmark/lib/data/api/api_service.dart` diganti menjadi `YOUR_NEWS_API_KEY`.)*
+> **Security Note:** The API key in `news_app_bookmark/lib/data/api/api_service.dart` has been replaced with the placeholder `YOUR_NEWS_API_KEY`.
 
-## Cara menjalankan
-1. Clone repository ini dan masuk ke folder `news_app_bookmark/`.
-2. Isi `_apiKey` pada `lib/data/api/api_service.dart` dengan API Key dari [newsapi.org](https://newsapi.org/).
-3. Jalankan `flutter pub get` lalu `flutter run`.
+---
+
+## How to Run Locally
+
+1. Clone this repository and navigate to the `news_app_bookmark/` directory.
+2. Replace `YOUR_NEWS_API_KEY` in `lib/data/api/api_service.dart` (`_apiKey`) with your own API key from [newsapi.org](https://newsapi.org/).
+3. Run `flutter pub get`, then run `flutter run`.
